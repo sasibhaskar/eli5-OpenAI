@@ -1,9 +1,9 @@
-# ELI5 Bot — Claude Version
-Explain any topic like I'm 5, powered by Anthropic's Claude.
+# ELI5 Bot — OpenAI Version
+Explain any topic like I'm 5, powered by OpenAI's gpt-5.4-mini.
 
-Built with: Next.js · Tailwind CSS · Anthropic SDK
+Built with: Next.js · Tailwind CSS · OpenAI SDK
 
 ## Run locally
 - Clone the repo
-- Add `ANTHROPIC_API_KEY` to `.env.local`
+- Add `OPENAI_API_KEY` to `.env.local`
 - `npm install && npm run dev`
