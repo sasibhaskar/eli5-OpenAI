@@ -7,3 +7,7 @@ Built with: Next.js · Tailwind CSS · OpenAI SDK
 - Clone the repo
 - Add `OPENAI_API_KEY` to `.env.local`
 - `npm install && npm run dev`
+
+## Error Fix related to "--turbopack"
+- Delete `.next` folder & `package-lock.json`
+- then Run `npm run dev` should fix the issue.
